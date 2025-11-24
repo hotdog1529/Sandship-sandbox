@@ -1,0 +1,29 @@
+:root{
+  --bg:#0b0f14;
+  --panel:#0f1720;
+  --accent:#f5c06b;
+  --muted:#9aa6b2;
+  --pit:#0d1b26;
+  --glass: rgba(255,255,255,0.04);
+  font-family: Inter, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+}
+
+*{box-sizing:border-box}
+html,body{height:100%;margin:0;background:linear-gradient(180deg,var(--bg),#071019);color:#e6eef6}
+header{padding:18px 24px;border-bottom:1px solid rgba(255,255,255,0.03);display:flex;flex-direction:column;gap:6px}
+h1{margin:0;font-size:18px;letter-spacing:0.6px}
+.subtitle{font-size:13px;color:var(--muted)}
+main{display:flex;gap:12px;padding:18px;align-items:start}
+.toolbar{width:120px;background:var(--panel);border-radius:10px;padding:10px;display:flex;flex-direction:column;gap:8px;box-shadow:0 4px 20px rgba(0,0,0,0.6)}
+.tool{background:var(--glass);border-radius:8px;padding:8px;display:flex;gap:8px;align-items:center;cursor:pointer;transition:transform .08s}
+.tool:hover{transform:translateY(-3px)}
+.tool svg{width:28px;height:28px;fill:none;stroke:var(--accent);stroke-width:1.6}
+.tool .label{font-size:12px;color:#dfe9f5}
+.tool.active{background:linear-gradient(90deg, rgba(245,192,107,0.12), rgba(245,192,107,0.04));box-shadow:0 6px 18px rgba(245,192,107,0.06)}
+
+.pit-area{flex:1;min-height:540px;background:linear-gradient(180deg,var(--pit),#07141a);border-radius:12px;padding:12px;position:relative;overflow:hidden;display:flex;align-items:center;justify-content:center}
+#pitCanvas{width:100%;height:100%;border-radius:8px;background:linear-gradient(180deg,#08131a,#021017);box-shadow:inset 0 6px 24px rgba(0,0,0,0.6)}
+.hud{position:absolute;left:24px;top:18px;background:rgba(0,0,0,0.28);padding:8px 12px;border-radius:999px;font-size:13px;color:var(--muted)}
+
+footer{padding:16px 24px;border-top:1px solid rgba(255,255,255,0.03);font-size:13px;color:var(--muted)}
+a{color:var(--accent);text-decoration:none}
