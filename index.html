@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Underwell Pit — Sandbox</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <h1>Underwell Pit — Sandbox</h1>
+    <div class="subtitle">A fan-made sandbox — <span class="credit">inspired by the game <em>Sandship: The Last Engineer</em></span></div>
+  </header>
+
+  <main>
+    <aside class="toolbar" id="toolbar" aria-label="Tools">
+      <div class="tool" data-tool="select" title="Select / Move">
+        <svg viewBox="0 0 24 24"><path d="M3 3l18 18"/></svg>
+        <div class="label">Select</div>
+      </div>
+
+      <div class="tool" data-tool="drill" title="Drill — remove material">
+        <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/></svg>
+        <div class="label">Drill</div>
+      </div>
+
+      <div class="tool" data-tool="cutter" title="Cutter — slice objects">
+        <svg viewBox="0 0 24 24"><path d="M2 12h20"/></svg>
+        <div class="label">Cutter</div>
+      </div>
+
+      <div class="tool" data-tool="welder" title="Welder — join/repair">
+        <svg viewBox="0 0 24 24"><rect x="6" y="6" width="12" height="12"/></svg>
+        <div class="label">Welder</div>
+      </div>
+
+      <div class="tool" data-tool="builder" title="Builder — place block">
+        <svg viewBox="0 0 24 24"><path d="M4 12h16v8H4z"/></svg>
+        <div class="label">Builder</div>
+      </div>
+
+      <div class="tool" data-tool="spawn" title="Spawn Person">
+        <svg viewBox="0 0 24 24"><path d="M12 7a2 2 0 1 0 0-4 2 2 0 0 0 0 4zM6 21v-1a4 4 0 0 1 4-4h4a4 4 0 0 1 4 4v1"/></svg>
+        <div class="label">Spawn</div>
+      </div>
+
+      <div class="tool" id="clear" title="Clear pit">
+        <svg viewBox="0 0 24 24"><path d="M3 6h18M8 6v14m8-14v14"/></svg>
+        <div class="label">Clear</div>
+      </div>
+    </aside>
+
+    <section class="pit-area" id="pitArea" aria-label="Underwell pit">
+      <canvas id="pitCanvas"></canvas>
+      <div class="hud" id="hud">Tool: <span id="activeTool">Select</span></div>
+    </section>
+  </main>
+
+  <footer>
+    <p>This sandbox is fan-made and <strong>inspired by the game <em>Sandship: The Last Engineer</em></strong>. No official affiliation. All assets here are original or SVG primitives.</p>
+    <p>&copy; <span id="year"></span> Underwell Sandbox — <a href="LICENSE">MIT License</a></p>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
